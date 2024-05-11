@@ -1,6 +1,6 @@
 Sure, here are some fictional website names that could potentially use Cloudflare services:
 
-Here are the links with "https://" added:
+Here are the links which are using cloudflare. 
 
 1. [CloudCraze.com](https://CloudCraze.com)
 2. [SkySyncs.net](https://SkySyncs.net)
